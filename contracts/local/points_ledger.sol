@@ -1,6 +1,6 @@
 pragma solidity ^0.8.20;
 
-contract IntegerUnderflowUnchecked {
+contract PointsLedger {
     mapping(address => uint256) public balances;
 
     function deposit() external payable {

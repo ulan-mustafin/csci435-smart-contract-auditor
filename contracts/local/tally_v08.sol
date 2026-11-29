@@ -1,6 +1,6 @@
 pragma solidity ^0.8.20;
 
-contract IntegerOverflowSafe {
+contract Tally {
     uint256 public total;
 
     function add(uint256 amount) external {

@@ -1,6 +1,6 @@
 pragma solidity ^0.7.6;
 
-contract ReentrancyVulnerable {
+contract CoinVault {
     mapping(address => uint256) public balances;
 
     function deposit() external payable {
