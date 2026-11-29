@@ -5,14 +5,19 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "smart-contract-auditor"
 version = "0.1.0"
-description = "LLM-powered Solidity vulnerability auditor"
+description = "Measuring LLM detection of reentrancy and integer overflow in Solidity against Slither"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "anthropic>=2.14,<3",
+    "matplotlib>=3.11",
+    "slither-analyzer==0.11.6",
+    "solc-select>=1.2",
+]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.0",
+    "pytest>=9.0",
 ]
 
 [tool.pytest.ini_options]
