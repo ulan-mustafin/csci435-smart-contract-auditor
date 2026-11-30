@@ -1,33 +1,34 @@
 # Smart Contract Auditor
-This project uses an LLM to audit Solidity contracts.
-It checks for reentrancy and integer overflow.
-It compares findings with labeled contracts.
-It reports precision and recall.
+CSCI 435 Final Project. Team 13: Adil Tatiyev and Ulan Mustafin.
 
-## Layout
-- `src/` contains the auditor.
-- `contracts/` contains Solidity inputs.
-- `data/` contains labels and processed data.
-- `prompts/` contains LLM prompts.
-- `reports/` contains benchmark results.
-- `tests/` contains tests.
+We created LLM-based Solidity vulnerability benchmarking program. It checks reentrancy and integer overflow.
 
-## Setup
-Requires Python 3.11 or newer. From a clean clone, run:
+Where you can use it - for example to compare LLM findings with labeled contracts or Slither.
+
+**Tech Stack that we used:** Python 3.11, Anthropic, Gemini, OpenRouter, Slither, pytest.
+
+## How to run it:
 
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -e '.[dev]'
 python -m pytest -q
+python -m smart_contract_auditor run --offline
+python -m smart_contract_auditor analyse
 ```
 
-On Windows, activate with `.venv\Scripts\activate` instead.
+`run --offline` uses stored model responses.
 
-The unit tests use a fake LLM client and do not need an API key. The labeled
-benchmark inputs are `data/raw/labels.json` and the Solidity files in
-`contracts/`. `prompts/vulnerability_audit.txt` defines the audit instructions.
-For a live Gemini call, set `GEMINI_API_KEY` in your environment; do not commit
-keys. The complete benchmark runner and report generation are not yet implemented.
+## AI use disclosure
 
-Overleaf link: https://www.overleaf.com/project/6afff34faeb224b1ab0b87af
+Generative-AI tools (GitHub Copilot and chat assistants) were used for discussion about implementation and overall architecture and writing/editing support. Our team reviewed all the suggestions and then we made a decision on how and what to implement.
+
+```sh
+printf 'ANTHROPIC_API_KEY=...\n' > .env
+python -m smart_contract_auditor run
+```
+
+```sh
+python -m smart_contract_auditor baseline
+```
