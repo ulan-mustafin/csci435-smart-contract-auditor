@@ -1,0 +1,14 @@
+{
+  "name": "pilot",
+  "labels": "data/raw/labels.json",
+  "prompts": ["zero_shot", "definitions", "few_shot", "step_by_step"],
+  "runs": 1,
+  "max_tokens": 4096,
+  "contracts": ["pub_re_etherstore", "pub_ar_token", "pub_ar_bec_token", "loc_re_coin_vault",
+                "loc_re_coin_vault_fixed", "loc_re_badge_minter", "loc_ar_tally_v07",
+                "loc_ar_tally_v08", "loc_ar_tally_v08_unchecked", "loc_ar_piggy_bank_v08_unchecked_guarded"],
+  "models": [
+    {"label": "Sonnet 5.5", "provider": "anthropic", "model": "claude-sonnet-5-5", "effort": "high", "thinking": "off"},
+    {"label": "Haiku 5.5", "provider": "anthropic", "model": "claude-haiku-5-5", "effort": "high", "thinking": "off"}
+  ]
+}
