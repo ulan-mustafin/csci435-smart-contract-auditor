@@ -1,0 +1,12 @@
+{
+  "name": "thinking",
+  "labels": "data/raw/labels.json",
+  "prompts": ["zero_shot", "definitions", "few_shot", "step_by_step"],
+  "runs": 3,
+  "max_tokens": 64000,
+  "models": [
+    {"label": "Sonnet 5.5 thinking", "provider": "anthropic", "model": "claude-sonnet-5-5", "effort": "high", "thinking": "adaptive"},
+    {"label": "Haiku 5.5 thinking", "provider": "anthropic", "model": "claude-haiku-5-5", "effort": "high", "thinking": "adaptive"},
+    {"label": "Haiku 5.5 thinking max", "provider": "anthropic", "model": "claude-haiku-5-5", "effort": "max", "thinking": "adaptive"}
+  ]
+}
