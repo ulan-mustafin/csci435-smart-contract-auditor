@@ -1,0 +1,21 @@
+model,prompt,runs,agreement,answers,parse_failures,format_violations,refusals,mean_output_tokens
+Haiku 5.5,definitions,3,0.8800,150,0,36,0,174.5400
+Haiku 5.5,few_shot,3,0.9400,150,0,6,0,100.4000
+Haiku 5.5,step_by_step,3,0.8600,150,3,10,0,441.4800
+Haiku 5.5,zero_shot,3,0.8600,150,0,26,0,78.2467
+Haiku 5.5 thinking,definitions,3,0.7800,150,0,0,0,532.1600
+Haiku 5.5 thinking,few_shot,3,0.8800,150,0,0,0,467.3267
+Haiku 5.5 thinking,step_by_step,3,0.9200,150,0,0,0,928.8333
+Haiku 5.5 thinking,zero_shot,3,0.9800,150,0,0,0,479.7800
+Haiku 5.5 thinking max,definitions,3,0.9400,150,0,0,0,7799.0267
+Haiku 5.5 thinking max,few_shot,3,0.9400,150,0,0,0,7628.2133
+Haiku 5.5 thinking max,step_by_step,3,0.9400,150,0,0,0,7909.0533
+Haiku 5.5 thinking max,zero_shot,3,0.9600,150,0,0,0,7026.3000
+Sonnet 5.5,definitions,3,0.9400,150,0,28,0,149.6467
+Sonnet 5.5,few_shot,3,0.9600,150,0,21,0,122.3600
+Sonnet 5.5,step_by_step,3,0.9200,150,0,0,0,377.0333
+Sonnet 5.5,zero_shot,3,0.9600,150,0,19,0,52.5333
+Sonnet 5.5 thinking,definitions,3,0.9600,150,0,72,0,234.7533
+Sonnet 5.5 thinking,few_shot,3,0.9600,150,0,59,0,190.9000
+Sonnet 5.5 thinking,step_by_step,3,0.9400,150,1,7,0,356.3267
+Sonnet 5.5 thinking,zero_shot,3,0.9200,150,0,57,0,214.6533

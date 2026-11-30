@@ -1,0 +1,81 @@
+model,prompt,variant,runs,flagged_mean,flagged_min,flagged_max
+Haiku 5.5,definitions,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5,definitions,0.8-unchecked safe,3,0.3333,0.3333,0.3333
+Haiku 5.5,definitions,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5,definitions,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5,few_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5,few_shot,0.8-unchecked safe,3,0.6667,0.6667,0.6667
+Haiku 5.5,few_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5,few_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5,step_by_step,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5,step_by_step,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5,step_by_step,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5,step_by_step,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5,zero_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5,zero_shot,0.8-unchecked safe,3,0.3333,0.3333,0.3333
+Haiku 5.5,zero_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5,zero_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking,definitions,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking,definitions,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking,definitions,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking,definitions,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking,few_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking,few_shot,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking,few_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking,few_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking,step_by_step,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking,step_by_step,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking,step_by_step,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking,step_by_step,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking,zero_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking,zero_shot,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking,zero_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking,zero_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking max,definitions,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking max,definitions,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking max,definitions,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking max,definitions,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking max,few_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking max,few_shot,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking max,few_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking max,few_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking max,step_by_step,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking max,step_by_step,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking max,step_by_step,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking max,step_by_step,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking max,zero_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking max,zero_shot,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Haiku 5.5 thinking max,zero_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Haiku 5.5 thinking max,zero_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5,definitions,0.8-checked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5,definitions,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5,definitions,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5,definitions,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5,few_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5,few_shot,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5,few_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5,few_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5,step_by_step,0.8-checked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5,step_by_step,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5,step_by_step,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5,step_by_step,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5,zero_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5,zero_shot,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5,zero_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5,zero_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5 thinking,definitions,0.8-checked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5 thinking,definitions,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5 thinking,definitions,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5 thinking,definitions,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5 thinking,few_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5 thinking,few_shot,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5 thinking,few_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5 thinking,few_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5 thinking,step_by_step,0.8-checked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5 thinking,step_by_step,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5 thinking,step_by_step,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5 thinking,step_by_step,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5 thinking,zero_shot,0.8-checked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5 thinking,zero_shot,0.8-unchecked safe,3,0.0000,0.0000,0.0000
+Sonnet 5.5 thinking,zero_shot,0.8-unchecked vulnerable,3,1.0000,1.0000,1.0000
+Sonnet 5.5 thinking,zero_shot,pre-0.8 vulnerable,3,1.0000,1.0000,1.0000
